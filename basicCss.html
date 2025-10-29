@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Basic CSS</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+
+  <style>
+    .subscribe {
+      background-color: red;
+      color: white;
+      border: none;
+      padding: 8px;
+      border-radius: 4px;
+      /* 16px = 1 rem */
+      font-size: 20px; 
+      cursor: pointer;
+    }
+    .like{
+      background-color: blue;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      font-size: 24px;
+      cursor: pointer;
+      padding: 6px;
+
+      display= flex;
+      justify-content: center;
+      align-items: center;
+
+    }
+    .icon{
+      font-size: 24px;
+    }
+  </style>
+</head>
+<body>
+  <button class="subscribe"><i class="fa-brands fa-youtube icon"></i>Subscribe</button>
+  <button class="like"> <i class="fa-brands fa-facebook"></i>Like</button>
+</body>
+</html>

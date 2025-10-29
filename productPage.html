@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Page</title>
+
+  <style>
+    .productCard {
+      background-color: rgb(236, 236, 236);
+      width: 220px;
+    }
+
+    .productImage {
+      width: 100%;
+    }
+
+    .productDetails {
+      padding: 20px;
+    }
+
+    /* *********** */
+    .productDetails > h1 {
+      margin: 0;
+      font-size: 20px;
+      font-weight: lighter;
+      color: brown;
+    }
+    .productDetails > h3 {
+      margin: 0;
+      font-weight: lighter;
+      font-size: 16px;
+    }
+    .productDetails > p {
+      font-size: 12px;
+      text-align: justify;
+    }
+    .productDetails > button {
+      background-color: brown;
+      border: 1px solid brown;
+      border-radius: 20px;
+      padding-block: 6px;
+      padding-inline: 20px;
+      font-size: 8px;
+      color: rgba(255, 255, 255, 0.922);
+      cursor: pointer;
+      transition: all 0.4s;
+    }
+
+    .productDetails > button:hover {
+      background-color: white;
+      color: brown;
+    }
+  </style>
+
+</head>
+<body>
+
+  <!-- product card -->
+  <div class="productCard">
+    <div>
+      <img class="productImage" src="https://img.freepik.com/free-photo/top-view-table-full-delicious-food-composition_23-2149141353.jpg" alt="">
+    </div>
+
+    <div class="productDetails">
+      <h1>Baked Bread</h1>
+      <h3>29.99 $</h3>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Earum sit, illo cum tempore animi perspiciatis, maxime iste ad asperiores accusantium voluptatibus maiores natus nihil impedit iure amet architecto saepe obcaecati.</p>
+      <button>BUY NOW</button>
+    </div>
+  </div>
+
+</body>
+</html>
